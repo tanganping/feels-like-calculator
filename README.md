@@ -7,8 +7,10 @@
 > **在线版**：[体感温度计算器](https://feels-like-calculator.netlify.app) — 纯静态页面，所有计算在本地浏览器完成，无任何数据上传。
 >
 > 仓库：[github.com/tanganping/feels-like-calculator](https://github.com/tanganping/feels-like-calculator)
->
-> Deployed on [Netlify](https://www.netlify.com)
+
+**Deployed on Netlify** → [https://www.netlify.com](https://www.netlify.com)
+
+本项目托管与部署由 [Netlify](https://www.netlify.com) 提供。
 
 ## 特性
 
