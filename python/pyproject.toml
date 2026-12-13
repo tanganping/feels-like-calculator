@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feels-like"
+version = "0.1.0"
+description = "体感温度计算工具集 — UTCI 中文分级、多源对比、候温季节判定"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["utci>=0.1"]
+
+[tool.setuptools.packages.find]
+include = ["feels_like*"]
