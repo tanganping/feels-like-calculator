@@ -4,7 +4,7 @@
 
 **为什么"8℃ 但感觉像 -3℃"？** 气温只是故事的一半——湿度、风速、太阳辐射共同决定了你的真实体感。本项目提供基于国际标准 UTCI 的体感计算：浏览器端在线计算器 + Python 库。
 
-> **在线版**：[体感温度计算器](https://feels-like-calculator.netlify.app) — 纯静态页面，所有计算在本地浏览器完成，无任何数据上传。
+> **在线版**：[体感温度计算器](https://tanganping-feels-like-calculator.netlify.app) — 纯静态页面，所有计算在本地浏览器完成，无任何数据上传。
 >
 > 仓库：[github.com/tanganping/feels-like-calculator](https://github.com/tanganping/feels-like-calculator)
 
@@ -22,7 +22,7 @@
 
 ## 网页版用法
 
-打开 [在线计算器](https://feels-like-calculator.netlify.app)，输入气温 / 湿度 / 风速（进阶项有辐射温度，晴天暴晒可加 10~20℃），点"计算体感"。内置"盛夏湿热 / 冬日风寒 / 春日微风 / 湿冷冻雨"四个一键预设。
+打开 [在线计算器](https://tanganping-feels-like-calculator.netlify.app)，输入气温 / 湿度 / 风速（进阶项有辐射温度，晴天暴晒可加 10~20℃），点"计算体感"。内置"盛夏湿热 / 冬日风寒 / 春日微风 / 湿冷冻雨"四个一键预设。
 
 ## Python 库用法
 
